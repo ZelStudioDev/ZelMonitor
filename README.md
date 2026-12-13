@@ -50,6 +50,7 @@ ZelMonitor is a modern Windows application for hardware monitoring, gaming perfo
 - Резервное копирование настроек.
 - Журнал ошибок.
 - Защита от повторного запуска программы.
+- Очистка истории ошибок и уведомлений.
 
 ## 📥 Download — Скачать
 
@@ -74,15 +75,15 @@ ZelMonitor is a modern Windows application for hardware monitoring, gaming perfo
 
 ## 📦 Current Version — Актуальная версия
 
-**v0.18.3 Beta — Stability Update**
+**v0.18.4 Beta — Shutdown & History Update**
 
 Основные изменения:
-- Улучшение стабильности программы.
-- Оптимизация фоновой работы.
-- Улучшение игрового оверлея.
-- Автозапуск с правами администратора.
-- Резервное копирование настроек.
-- Исправление ошибок сборки.
+- Очистка истории ошибок.
+- Очистка истории уведомлений.
+- Улучшение механизма завершения работы программы.
+- Улучшение завершения ZelFPS.
+- Расширенное журналирование.
+- Повышение стабильности фоновых процессов.
 
 [📋 Release History](https://github.com/ZelStudioDev/ZelMonitor/releases)
 
