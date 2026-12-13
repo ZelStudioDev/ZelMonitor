@@ -6,9 +6,8 @@
 
 | Version | Security Support |
 | --- | --- |
-| v0.18.3 Beta | ✅ Supported |
-| v0.18.2 Beta | ❌ Unsupported |
-| v0.18.1 Beta | ❌ Unsupported |
+| v0.18.4 Beta | ✅ Supported |
+| v0.18.3 Beta | ❌ Unsupported |
 | Older versions | ❌ Unsupported |
 
 Рекомендуется использовать последнюю доступную версию ZelMonitor.
