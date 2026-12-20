@@ -2,7 +2,7 @@
 
 **Hardware Monitoring • Gaming Analytics • System Diagnostics**
 
-![Version](https://img.shields.io/badge/Version-0.18.4_Beta-blue)
+![Version](https://img.shields.io/badge/Version-0.18.5-beta-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6)
 ![Status](https://img.shields.io/badge/Status-Active_Development-brightgreen)
 ![Edition](https://img.shields.io/badge/Edition-Classic-purple)
