@@ -1,132 +1,74 @@
+
 # ZelMonitor
 
-**Hardware Monitoring • Gaming Analytics • System Diagnostics**
+![Version](https://img.shields.io/badge/version-0.18.5--beta-brightgreen)
+![Platform](https://img.shields.io/badge/platform-Windows-blue)
+![Status](https://img.shields.io/badge/status-Public%20Beta-orange)
 
-![Version](https://img.shields.io/badge/Version-0.18.5-beta-blue)
-![Platform](https://img.shields.io/badge/Platform-Windows-0078D6)
-![Status](https://img.shields.io/badge/Status-Active_Development-brightgreen)
-![Edition](https://img.shields.io/badge/Edition-Classic-purple)
-![Developer](https://img.shields.io/badge/Developer-Zel_Studio-orange)
+**ZelMonitor** — приложение для мониторинга состояния компьютера, игровой производительности и диагностики системы в реальном времени.
 
----
+Разрабатывается командой **Zel Studio**.
 
-## 📖 About — О программе
+## 🎄 Что нового в v0.18.5 Beta
 
-**ZelMonitor** — современная программа для мониторинга компьютера, анализа игровой производительности и диагностики системы, разрабатываемая Zel Studio.
+- Новый раздел «О программе».
+- Анимированная навигация.
+- Новогодняя и рождественская тема.
+- Улучшенное оформление интерфейса.
+- Быстрый доступ к информации о программе и полезным ссылкам.
 
-Программа объединяет аппаратный мониторинг, игровой оверлей, статистику игровых сессий и библиотеку игр в едином интерфейсе.
+## 🚀 Основные возможности
 
-ZelMonitor is a modern Windows application for hardware monitoring, gaming performance analytics and system diagnostics, developed by Zel Studio.
-
-## ✨ Features — Возможности
-
-### 🖥️ Hardware Monitoring
-- Мониторинг CPU и GPU.
-- Отображение температур компонентов.
-- Мониторинг RAM и VRAM.
-- Информация о системных ресурсах.
-- Мониторинг запущенных процессов.
-
-### 🎮 Gaming Analytics
-- FPS в реальном времени.
-- Frametime и 1% Low.
-- Игровой оверлей.
-- Автоматическое отслеживание игровых сессий.
-- История игровой производительности.
+- Мониторинг CPU, GPU, RAM и VRAM.
+- Отображение температур и нагрузки комплектующих.
+- Игровой оверлей с FPS, Frametime и 1% Low.
 - Библиотека установленных игр.
-
-### 🎨 Personalization
-- Современный интерфейс Classic Edition.
-- Настраиваемые цветовые схемы.
-- Персонализация фона.
-- Настраиваемые горячие клавиши.
+- Статистика игровых сессий.
+- Диагностика Windows.
+- История нагрузки и уведомлений.
+- Персонализация интерфейса.
+- Автоматическая проверка обновлений.
 - Поддержка русского и английского языков.
 
-### ⚙️ System Integration
-- Автозапуск вместе с Windows с правами администратора.
-- Работа в системном трее.
-- Системные уведомления.
-- Автоматическое обновление программы.
-- Резервное копирование настроек.
-- Журнал ошибок.
-- Защита от повторного запуска программы.
-- Очистка истории ошибок и уведомлений.
+## 📸 Скриншоты
 
-## 📥 Download — Скачать
+### О программе
 
-Актуальные версии ZelMonitor доступны в разделе Releases.
+![About](docs/screenshots/about-ru.png)
 
-[⬇️ Download ZelMonitor](https://github.com/ZelStudioDev/ZelMonitor/releases)
+### Новогодняя тема
 
-### Installation — Установка
+![Holiday Theme](docs/screenshots/about-holiday.png)
 
-1. Скачайте актуальный установщик.
-2. Установите ZelMonitor.
-3. Запустите программу.
-4. Настройте мониторинг и игровой оверлей.
+## 📥 Скачать
 
-Для полноценного аппаратного мониторинга рекомендуется запуск с правами администратора.
+Последняя версия доступна в разделе [Releases](https://github.com/ZelStudioDev/ZelMonitor/releases).
 
-## 🖥️ System Requirements — Системные требования
+1. Скачайте установщик Setup.exe.
+2. Установите приложение.
+3. Запустите ZelMonitor.
 
-- Windows 10 / Windows 11 (64-bit recommended).
-- Права администратора для отдельных функций мониторинга.
-- Интернет-подключение для получения обновлений.
+## 💻 Системные требования
 
-## 📦 Current Version — Актуальная версия
+- Windows 10 / 11 (64-bit).
+- Для некоторых функций необходимы права администратора.
 
-**v0.18.4 Beta — Shutdown & History Update**
+## 🐛 Обратная связь
 
-Основные изменения:
-- Очистка истории ошибок.
-- Очистка истории уведомлений.
-- Улучшение механизма завершения работы программы.
-- Улучшение завершения ZelFPS.
-- Расширенное журналирование.
-- Повышение стабильности фоновых процессов.
+Нашли ошибку или хотите предложить новую функцию?
 
-[📋 Release History](https://github.com/ZelStudioDev/ZelMonitor/releases)
+Оставьте сообщение в разделе [Issues](https://github.com/ZelStudioDev/ZelMonitor/issues).
 
-## 🗺️ Roadmap — Развитие проекта
+## 💚 Поддержать проект
 
-ZelMonitor находится в активной разработке.
+ZelMonitor — развивающийся проект. Ваша поддержка помогает выпускать новые обновления и улучшать приложение.
 
-Основные направления развития:
-
-- [ ] Оптимизация производительности.
-- [ ] Расширение игровой статистики.
-- [ ] Улучшение аппаратного мониторинга.
-- [ ] Расширение возможностей диагностики.
-- [ ] Улучшение пользовательского интерфейса.
-- [ ] Повышение общей стабильности программы.
-- [ ] Подготовка к стабильному релизу v1.0.
-
-## 🐛 Bug Reports & Feedback
-
-Обнаружили ошибку или хотите предложить новую функцию?
-
-Сообщите об этом через GitHub Issues.
-
-[🐛 Report a Bug](https://github.com/ZelStudioDev/ZelMonitor/issues)
-
-## ❤️ Support — Поддержать проект
-
-ZelMonitor — независимый программный проект Zel Studio.
-
-Вы можете поддержать дальнейшую разработку, тестирование и развитие программы.
-
-[❤️ Support Zel Studio](https://donatex.gg/donate/zelstudio)
-
-Если вам нравится проект, поставьте ⭐ этому репозиторию.
-
-## ⚠️ Development Status
-
-ZelMonitor находится на стадии Beta-тестирования. Некоторые функции могут работать нестабильно или изменяться в процессе разработки.
+[Поддержать через DonateX](https://donatex.gg/donate/zelstudio)
 
 ---
 
-**ZelMonitor — Monitor. Analyze. Improve.**
+> ZelMonitor находится на стадии публичного бета-тестирования.
 
-Developed by **Zel Studio**
+**© 2026 Zel Studio**
 
-© 2026 Zel Studio. All rights reserved.
+*Smart software. Simple solutions.*
