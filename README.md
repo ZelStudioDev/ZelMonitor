@@ -34,13 +34,25 @@
 
 ## 📸 Скриншоты
 
-### О программе
+### Обзор системы
 
-![About](docs/screenshots/about-ru.png)
+![Мониторинг системы в ZelMonitor](docs/screenshots/overview.png)
+
+Обзор системы, история нагрузки и настройки оверлея сняты на виртуальной машине Windows. Часть датчиков недоступна. В предпросмотре оверлея показаны демонстрационные значения.
+
+| История нагрузки | Настройки игрового оверлея |
+| :---: | :---: |
+| [![График загрузки процессора](docs/screenshots/load-history.png)](docs/screenshots/load-history.png) | [![Предпросмотр игрового оверлея](docs/screenshots/overlay.png)](docs/screenshots/overlay.png) |
 
 ### Новогодняя тема
 
-![Holiday Theme](docs/screenshots/about-holiday.png)
+![Обзор системы в теме «Новый год и Рождество»](docs/screenshots/holiday-overview.png)
+
+### О программе
+
+| Классическая тема | Новогодняя тема |
+| :---: | :---: |
+| [![О программе](docs/screenshots/about-ru.png)](docs/screenshots/about-ru.png) | [![О программе в новогодней теме](docs/screenshots/about-holiday.png)](docs/screenshots/about-holiday.png) |
 
 ## 📥 Скачать
 
@@ -70,6 +82,8 @@ ZelMonitor — развивающийся проект. Ваша поддерж�
 ---
 
 > ZelMonitor находится на стадии публичного бета-тестирования.
+
+[Лицензия ZelMonitor](LICENSE)
 
 **© 2026 Zel Studio**
 
