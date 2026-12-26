@@ -10,7 +10,11 @@
 | v0.18.3 Beta | ❌ Unsupported |
 | Older versions | ❌ Unsupported |
 
-Рекомендуется использовать последнюю доступную версию ZelMonitor.
+Актуальная публичная бета-версия — [v0.18.6 Beta](https://github.com/ZelStudioDev/ZelMonitor/releases/tag/v0.18.6-beta). Для проверки установщика `ZelMonitor-0.18.6-beta-Setup.exe` используйте SHA-256, указанный GitHub для этого релиза.
+
+```text
+1fe7181353fdb267edc830f6fecef4b911541e8f4c41eb5df8c7f9bdcfdd5204
+```
 
 ## 🔒 Security — Безопасность
 

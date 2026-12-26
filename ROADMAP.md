@@ -6,9 +6,9 @@
 
 ## 📌 Development Status — Статус разработки
 
-- **Current Version:** v0.18.3 Beta
+- **Current Version:** [v0.18.6 Beta](https://github.com/ZelStudioDev/ZelMonitor/releases/tag/v0.18.6-beta) — Stability Update
 - **Edition:** Classic Edition
-- **Status:** Active Development
+- **Status:** Public Beta
 - **Platform:** Windows
 - **Developer:** Zel Studio
 
@@ -31,6 +31,10 @@
 - [x] Очистка истории ошибок.
 - [x] Очистка истории уведомлений.
 - [x] Журналирование процесса завершения работы.
+- [x] Раздел «О программе» и анимация навигации.
+- [x] Новогодняя и рождественская тема.
+- [x] Восстановление настроек из резервной копии при повреждении файла.
+- [x] Повторная проверка размера и SHA-256 перед отложенной установкой.
 
 ## 🔧 Stability — Стабильность
 

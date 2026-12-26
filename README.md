@@ -1,7 +1,7 @@
 
 # ZelMonitor
 
-![Version](https://img.shields.io/badge/version-0.18.5--beta-brightgreen)
+![Version](https://img.shields.io/badge/version-0.18.6--beta-brightgreen)
 ![Platform](https://img.shields.io/badge/platform-Windows-blue)
 ![Status](https://img.shields.io/badge/status-Public%20Beta-orange)
 
@@ -9,13 +9,15 @@
 
 Разрабатывается командой **Zel Studio**.
 
-## 🎄 Что нового в v0.18.5 Beta
+## 🔧 Что нового в v0.18.6 Beta — Stability Update
 
-- Новый раздел «О программе».
-- Анимированная навигация.
-- Новогодняя и рождественская тема.
-- Улучшенное оформление интерфейса.
-- Быстрый доступ к информации о программе и полезным ссылкам.
+- Если файл настроек повреждён, ZelMonitor восстанавливает параметры из резервной копии.
+- При выходе ZelFPS завершает работу надёжнее, а фоновый мониторинг больше не запускается повторно.
+- Расширена проверка параметров автозапуска Windows.
+- Перед отложенной установкой ZelMonitor повторно проверяет размер файла и SHA-256.
+- При быстром переключении тем анимация создаёт меньше нагрузки.
+
+[История изменений](CHANGELOG.md)
 
 ## 🚀 Основные возможности
 
@@ -42,9 +44,9 @@
 
 ## 📥 Скачать
 
-Последняя версия доступна в разделе [Releases](https://github.com/ZelStudioDev/ZelMonitor/releases).
+[ZelMonitor v0.18.6 Beta](https://github.com/ZelStudioDev/ZelMonitor/releases/tag/v0.18.6-beta) · 26 декабря 2026 г. · [Все версии](https://github.com/ZelStudioDev/ZelMonitor/releases)
 
-1. Скачайте установщик Setup.exe.
+1. Скачайте [ZelMonitor-0.18.6-beta-Setup.exe](https://github.com/ZelStudioDev/ZelMonitor/releases/download/v0.18.6-beta/ZelMonitor-0.18.6-beta-Setup.exe).
 2. Установите приложение.
 3. Запустите ZelMonitor.
 
